@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090f,50:4c1d95,100:8b5cf6&height=220&section=header&text=Mohamed%20Sekkar&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20%26%20Mobile%20Developer%20%C2%B7%20Paris&descSize=18&descAlignY=56&animation=fadeIn" width="100%" alt="Mohamed Sekkar — Full-Stack & Mobile Developer, Paris" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090f,50:4c1d95,100:8b5cf6&height=220&section=header&text=Mohamed%20Sekkar&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20and%20Mobile%20Developer%20%C2%B7%20Paris&descSize=18&descAlignY=56&animation=fadeIn" width="100%" alt="Mohamed Sekkar, Full-Stack and Mobile Developer, Paris" />
 
 <a href="https://www.mohamedsekkar.com">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1100&color=A78BFA&center=true&vCenter=true&width=680&lines=I+build+things+people+love+to+use.;Web+%C2%B7+Mobile+%C2%B7+Backend+%C2%B7+Design;Co-founder+of+Wardd+Studios;Open+to+a+12-month+alternance+in+France+%F0%9F%87%AB%F0%9F%87%B7" alt="I build things people love to use" />
