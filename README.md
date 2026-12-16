@@ -129,11 +129,15 @@ Today I'm preparing the **CDA title (Level 6) at SCHOLIA** and looking for my ne
 </picture>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mosugar/Mosugar/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mosugar/Mosugar/output/github-snake.svg">
-    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Mosugar/Mosugar/output/github-snake-dark.svg">
-  </picture>
+  <a href="https://github.com/Mosugar">
+    <picture>
+      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mosugar/Mosugar/output/contributions-mobile-dark.svg">
+      <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mosugar/Mosugar/output/contributions-mobile-light.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mosugar/Mosugar/output/contributions-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mosugar/Mosugar/output/contributions-light.svg">
+      <img alt="My GitHub contributions over the last year, updated automatically" src="https://raw.githubusercontent.com/Mosugar/Mosugar/output/contributions-light.svg">
+    </picture>
+  </a>
 </p>
 
 <p align="center">
