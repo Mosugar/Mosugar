@@ -1,2 +1,5 @@
 # Local README previews (not versioned)
 /docs/readme-captures/
+
+# Python cache from the asset scripts
+__pycache__/
