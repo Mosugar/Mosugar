@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="193" height="38" viewBox="0 0 321 64" role="img" aria-label="LinkedIn: Connect"><title>LinkedIn: Connect</title><style>
+text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif}
+.mono{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace}
+.dot{transform-box:fill-box;transform-origin:center;animation:pulse 5.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.55);opacity:.6}}
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style><rect x="1" y="1" width="319" height="62" rx="31" fill="#24183F" stroke="#2C2050" stroke-width="2"/><circle cx="30" cy="32" r="7" fill="#8B5CF6"/><text x="46" y="41" font-size="26" font-weight="700" fill="#FFFFFF">LinkedIn</text><line x1="179" y1="18" x2="179" y2="46" stroke="#2C2050" stroke-width="2"/><text x="191" y="41" font-size="26" fill="#C4B5FD">Connect</text></svg>
