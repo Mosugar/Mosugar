@@ -1,25 +1,39 @@
-<div align="center">
+<p align="center">
+  <a href="https://www.mohamedsekkar.com">
+    <picture>
+      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-mobile-dark.svg">
+      <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/header-mobile-light.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+      <img src="assets/header-light.svg" alt="Mohamed Sekkar, Full-Stack &amp; Mobile Developer, Paris. I build things people love to use.">
+    </picture>
+  </a>
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090f,50:4c1d95,100:8b5cf6&height=220&section=header&text=Mohamed%20Sekkar&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20and%20Mobile%20Developer%20%C2%B7%20Paris&descSize=18&descAlignY=56&animation=fadeIn" width="100%" alt="Mohamed Sekkar, Full-Stack and Mobile Developer, Paris" />
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/ticker-mobile-dark.svg">
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/ticker-mobile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ticker-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/ticker-light.svg">
+    <img src="assets/ticker-light.svg" alt="Web · Mobile · Backend · Design">
+  </picture>
+</p>
 
-<a href="https://www.mohamedsekkar.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1100&color=A78BFA&center=true&vCenter=true&width=680&lines=I+build+things+people+love+to+use.;Web+%C2%B7+Mobile+%C2%B7+Backend+%C2%B7+Design;Co-founder+of+Wardd+Studios;Open+to+a+12-month+alternance+in+France+%F0%9F%87%AB%F0%9F%87%B7" alt="I build things people love to use" />
-</a>
+<p align="center">
+  <a href="https://www.mohamedsekkar.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/link-portfolio-light.svg"><img src="assets/link-portfolio-light.svg" alt="Portfolio: mohamedsekkar.com"></picture></a>
+  <a href="https://www.linkedin.com/in/mohamedsekkar/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/link-linkedin-light.svg"><img src="assets/link-linkedin-light.svg" alt="LinkedIn: connect"></picture></a>
+  <a href="https://www.behance.net/mohamed_sekkar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-behance-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/link-behance-light.svg"><img src="assets/link-behance-light.svg" alt="Behance: designs"></picture></a>
+  <a href="mailto:contact@mohamedsekkar.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/link-email-light.svg"><img src="assets/link-email-light.svg" alt="Email: say hi"></picture></a>
+</p>
 
-<br/><br/>
-
-<a href="https://www.mohamedsekkar.com"><img src="https://img.shields.io/badge/Portfolio-mohamedsekkar.com-8b5cf6?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=09090f" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/mohamedsekkar/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=09090f" alt="LinkedIn" /></a>
-<a href="https://www.behance.net/mohamed_sekkar"><img src="https://img.shields.io/badge/Behance-Designs-1769FF?style=for-the-badge&logo=behance&logoColor=white&labelColor=09090f" alt="Behance" /></a>
-<a href="mailto:contact@mohamedsekkar.com"><img src="https://img.shields.io/badge/Email-Say_hi-22c55e?style=for-the-badge&logo=gmail&logoColor=white&labelColor=09090f" alt="Email" /></a>
-
-</div>
-
-<br/>
-
-<table>
-<tr>
-<td width="58%" valign="top">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/divider-hello-mobile-dark.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/divider-hello-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-hello-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-hello-light.svg">
+  <img src="assets/divider-hello-light.svg" alt="01 · Hello">
+</picture>
 
 ### 👋 Hey, I'm Mohamed
 
@@ -29,143 +43,107 @@ As co-founder and head of development at **Wardd Studios**, I built sites and ap
 
 Today I'm preparing the **CDA title (Level 6) at SCHOLIA** and looking for my next team.
 
-> 🤝 **Open to a 12-month alternance in France**
-> 1 week at school · 3 weeks with you · Île-de-France
+> 🤝 **Open to a 12-month alternance in France**<br>1 week at school · 3 weeks with you · Île-de-France
 >
 > 🇫🇷 *Je cherche une alternance de 12 mois. Parlons-en !*
 
-</td>
-<td width="42%" valign="top">
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/editor-mobile-dark.svg">
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/editor-mobile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/editor-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/editor-light.svg">
+    <img src="assets/editor-light.svg" alt="const mohamed = { based: &quot;Paris, France&quot;, role: &quot;Full-Stack &amp; Mobile Dev&quot;, stack: [&quot;React&quot;, &quot;Laravel&quot;, &quot;React Native&quot;], alsoDo: [&quot;UI/UX&quot;, &quot;Spring Boot&quot;, &quot;Next.js&quot;], speaks: [&quot;Français&quot;, &quot;English&quot;, &quot;العربية&quot;], shipping: &quot;since 2023&quot;, lookingFor: &quot;12-month alternance&quot;, funFact: &quot;I design what I build&quot; }">
+  </picture>
+</p>
 
-```ts
-const mohamed = {
-  based: "Paris, France 🇫🇷",
-  role: "Full-Stack & Mobile Dev",
-  stack: ["React", "Laravel", "React Native"],
-  alsoDo: ["UI/UX", "Spring Boot", "Next.js"],
-  speaks: ["Français", "English", "العربية"],
-  shipping: "since 2023",
-  lookingFor: "12-month alternance",
-  funFact: "I design what I build 🎨",
-};
-```
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/divider-stack-mobile-dark.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/divider-stack-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-stack-light.svg">
+  <img src="assets/divider-stack-light.svg" alt="02 · What I work with">
+</picture>
 
-</td>
-</tr>
-</table>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills-frontend-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/skills-frontend-light.svg"><img src="assets/skills-frontend-light.svg" alt="Frontend: React, Next.js, TypeScript, JavaScript, Tailwind, Sass, Vite"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills-mobile-backend-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/skills-mobile-backend-light.svg"><img src="assets/skills-mobile-backend-light.svg" alt="Mobile and Backend: React Native, Laravel, PHP, Java, Spring Boot, Node.js, Express"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills-data-tools-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/skills-data-tools-light.svg"><img src="assets/skills-data-tools-light.svg" alt="Data and Tools: MySQL, PostgreSQL, Supabase, MongoDB, Docker, Git, Figma"></picture>
+</p>
 
----
+<p align="center"><sub>+ Expo · GSAP · Framer Motion · Stripe · Apple Pay · Alpine.js</sub></p>
 
-## 🛠️ What I work with
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/divider-shipped-mobile-dark.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/divider-shipped-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-shipped-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-shipped-light.svg">
+  <img src="assets/divider-shipped-light.svg" alt="03 · Things I've shipped">
+</picture>
 
-<div align="center">
+<p align="center">
+  <a href="https://warddstudio.ma"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-wardd-music-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-wardd-music-light.svg"><img src="assets/project-wardd-music-light.svg" alt="Wardd Music: studio site with session booking and an AI assistant. Stack: Next.js, React, Tailwind, GSAP. Open the live site"></picture></a>
+  <a href="https://www.mohamedsekkar.com/projets/recur"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-recur-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-recur-light.svg"><img src="assets/project-recur-light.svg" alt="Recur: subscription tracker, 100% offline. Stack: Expo, React Native, TypeScript, SQLite. Open the case study"></picture></a>
+  <a href="https://www.mohamedsekkar.com/projets/eljamai-couture"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-eljamai-couture-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-eljamai-couture-light.svg"><img src="assets/project-eljamai-couture-light.svg" alt="ElJamai Couture: couture e-shop with Stripe and Apple Pay. Stack: React, Laravel, MySQL, Stripe. Open the case study"></picture></a>
+  <a href="https://repererh.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-repere-rh-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-repere-rh-light.svg"><img src="assets/project-repere-rh-light.svg" alt="Repère RH: HR firm site with automated emails. Stack: Laravel 12, PHP 8.3, Tailwind 4, Alpine.js. Open the live site"></picture></a>
+  <a href="https://nexly.nexlychat.workers.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-nexly-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-nexly-light.svg"><img src="assets/project-nexly-light.svg" alt="Nexly, in progress: random video and text chat, no account. Stack: Next.js 15, React 19, TypeScript, Supabase Realtime, Cloudflare. Try it"></picture></a>
+</p>
 
-**Frontend**<br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,sass,vite&theme=dark" alt="React, Next.js, TypeScript, JavaScript, Tailwind, Sass, Vite" />
+<details>
+<summary><b>Details, case studies and code</b></summary>
 
-**Mobile & Backend**<br/>
-<img src="https://skillicons.dev/icons?i=react,laravel,php,java,spring,nodejs,express&theme=dark" alt="React Native, Laravel, PHP, Java, Spring Boot, Node.js, Express" />
+- **🎵 Wardd Music**: website for a recording studio: releases, packs, **session booking** and an **AI assistant**, in French and Arabic (RTL).<br>
+  [**Live**](https://warddstudio.ma) · [Case study](https://www.mohamedsekkar.com/projets/wardd-music) · [Code](https://github.com/Mosugar/WARDD-V3)
+- **📱 Recur**: subscription tracker for iOS & Android: totals, upcoming payments and reminders. **100% offline, no account.**<br>
+  [Case study](https://www.mohamedsekkar.com/projets/recur) · [App code](https://github.com/Mosugar/recur) · [API code](https://github.com/Mosugar/recur-api)
+- **👗 ElJamai Couture**: e-commerce for a couture house selling to the **UAE**, with **Stripe and Apple Pay** checkout.<br>
+  [Case study](https://www.mohamedsekkar.com/projets/eljamai-couture) · [Design](https://www.behance.net/mohamed_sekkar)
+- **🧑‍💼 Repère RH**: site for a training & recruitment firm: 10 service areas, quote and contact forms with **automated emails**. Live in production.<br>
+  [**Live**](https://repererh.com) · [Case study](https://www.mohamedsekkar.com/projets/repere-rh)
+- **💬 Nexly** <sup>🚧 in progress</sup>: random video & text chat, an Omegle alternative: **real-time matching**, **on-device nudity blur** and moderation, no account needed.<br>
+  [**Try it**](https://nexly.nexlychat.workers.dev) · [Case study](https://www.mohamedsekkar.com/projets/nexly)
 
-**Data & Tools**<br/>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,supabase,mongodb,docker,git,figma&theme=dark" alt="MySQL, PostgreSQL, Supabase, MongoDB, Docker, Git, Figma" />
+</details>
 
-<sub>+ Expo · GSAP · Framer Motion · Stripe · Apple Pay · Alpine.js</sub>
+<p align="center"><sub>More work (CSBA Law Firm, Smiley Dentist, Gourmet &amp; Grove, Tirryaq…) on <a href="https://www.mohamedsekkar.com"><b>mohamedsekkar.com</b></a></sub></p>
 
-</div>
-
----
-
-## 🚀 Things I've shipped
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🎵 Wardd Music
-Website for a recording studio: releases, packs, **session booking** and an **AI assistant**, in French and Arabic (RTL).
-
-`Next.js` `React` `Tailwind` `GSAP`
-
-[**Live**](https://warddstudio.ma) · [Case study](https://www.mohamedsekkar.com/projets/wardd-music) · [Code](https://github.com/Mosugar/WARDD-V3)
-
-</td>
-<td width="50%" valign="top">
-
-### 📱 Recur
-Subscription tracker for iOS & Android: totals, upcoming payments and reminders. **100% offline, no account.**
-
-`Expo` `React Native` `TypeScript` `SQLite`
-
-[Case study](https://www.mohamedsekkar.com/projets/recur) · [App code](https://github.com/Mosugar/recur) · [API code](https://github.com/Mosugar/recur-api)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 👗 ElJamai Couture
-E-commerce for a couture house selling to the **UAE**, with **Stripe and Apple Pay** checkout.
-
-`React` `Laravel` `MySQL` `Stripe`
-
-[Case study](https://www.mohamedsekkar.com/projets/eljamai-couture) · [Design](https://www.behance.net/mohamed_sekkar)
-
-</td>
-<td width="50%" valign="top">
-
-### 🧑‍💼 Repère RH
-Site for a training & recruitment firm: 10 service areas, quote and contact forms with **automated emails**. Live in production.
-
-`Laravel 12` `PHP 8.3` `Tailwind 4` `Alpine.js`
-
-[**Live**](https://repererh.com) · [Case study](https://www.mohamedsekkar.com/projets/repere-rh)
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### 💬 Nexly <sup>🚧 in progress</sup>
-Random video & text chat, an Omegle alternative: **real-time matching**, **on-device nudity blur** and moderation, no account needed.
-
-`Next.js 15` `React 19` `TypeScript` `Supabase Realtime` `Cloudflare`
-
-[**Try it**](https://nexly.nexlychat.workers.dev) · [Case study](https://www.mohamedsekkar.com/projets/nexly)
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-<sub>More work (CSBA Law Firm, Smiley Dentist, Gourmet & Grove, Tirryaq…) on <a href="https://www.mohamedsekkar.com"><b>mohamedsekkar.com</b></a></sub>
-</div>
-
----
-
-## 🌱 Right now
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/divider-now-mobile-dark.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/divider-now-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-now-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-now-light.svg">
+  <img src="assets/divider-now-light.svg" alt="04 · Right now">
+</picture>
 
 - 🎓 Preparing the **CDA title** at SCHOLIA (2026 – 2027)
 - 🔓 Contributing to **open source** in the React, Expo and Laravel ecosystems
 - 💬 Building **Nexly**, real-time video chat
 - 🔍 Looking for a **12-month alternance**: full-stack, frontend or mobile
 
----
-
-<div align="center">
-
-### 🐍 My contributions
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mosugar/Mosugar/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mosugar/Mosugar/output/github-snake.svg" />
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Mosugar/Mosugar/output/github-snake-dark.svg" />
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/divider-contributions-mobile-dark.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/divider-contributions-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-contributions-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-contributions-light.svg">
+  <img src="assets/divider-contributions-light.svg" alt="05 · My contributions">
 </picture>
 
-<br/><br/>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mosugar/Mosugar/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mosugar/Mosugar/output/github-snake.svg">
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Mosugar/Mosugar/output/github-snake-dark.svg">
+  </picture>
+</p>
 
-**Got a project or an alternance in mind?**<br/>
-<a href="https://www.mohamedsekkar.com/#contact"><b>Let's talk →</b></a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,50:4c1d95,100:09090f&height=110&section=footer" width="100%" alt="" />
-
-</div>
+<p align="center">
+  <a href="https://www.mohamedsekkar.com/#contact">
+    <picture>
+      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/footer-mobile-dark.svg">
+      <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/footer-mobile-light.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
+      <img src="assets/footer-light.svg" alt="Got a project or an alternance in mind? Let's talk →">
+    </picture>
+  </a>
+</p>
