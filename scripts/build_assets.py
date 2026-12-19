@@ -340,6 +340,7 @@ PROJECTS = {
     "recur": ("📱", "Recur", "Subscription tracker, 100% offline", ["Expo", "React Native", "TypeScript", "SQLite"], "Case study →", None),
     "eljamai-couture": ("👗", "ElJamai Couture", "Couture e-shop: Stripe & Apple Pay", ["React", "Laravel", "MySQL", "Stripe"], "Case study →", None),
     "repere-rh": ("🧑‍💼", "Repère RH", "HR firm site, automated emails", ["Laravel 12", "PHP 8.3", "Tailwind 4", "Alpine.js"], "Live ↗", None),
+    "sky-services-maroc": ("📨", "Sky Services Maroc", "Bulk SMS agency site, quote flow", ["Laravel 13", "PHP 8.3", "Tailwind 4", "Alpine.js"], "Live ↗", None),
     "nexly": ("💬", "Nexly", "Random video & text chat, no account", ["Next.js 15", "React 19", "TypeScript", "Supabase Realtime", "Cloudflare"],
               "Try it ↗", "in progress"),
 }
