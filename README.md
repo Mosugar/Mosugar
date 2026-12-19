@@ -86,6 +86,7 @@ Today I'm preparing the **CDA title (Level 6) at SCHOLIA** and looking for my ne
   <a href="https://www.mohamedsekkar.com/projets/recur"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-recur-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-recur-light.svg"><img src="assets/project-recur-light.svg" alt="Recur: subscription tracker, 100% offline. Stack: Expo, React Native, TypeScript, SQLite. Open the case study"></picture></a>
   <a href="https://www.mohamedsekkar.com/projets/eljamai-couture"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-eljamai-couture-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-eljamai-couture-light.svg"><img src="assets/project-eljamai-couture-light.svg" alt="ElJamai Couture: couture e-shop with Stripe and Apple Pay. Stack: React, Laravel, MySQL, Stripe. Open the case study"></picture></a>
   <a href="https://repererh.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-repere-rh-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-repere-rh-light.svg"><img src="assets/project-repere-rh-light.svg" alt="Repère RH: HR firm site with automated emails. Stack: Laravel 12, PHP 8.3, Tailwind 4, Alpine.js. Open the live site"></picture></a>
+  <a href="https://skyservicesmaroc.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-sky-services-maroc-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-sky-services-maroc-light.svg"><img src="assets/project-sky-services-maroc-light.svg" alt="Sky Services Maroc: bulk SMS agency site with a quote flow. Stack: Laravel 13, PHP 8.3, Tailwind 4, Alpine.js. Open the live site"></picture></a>
   <a href="https://nexly.nexlychat.workers.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-nexly-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-nexly-light.svg"><img src="assets/project-nexly-light.svg" alt="Nexly, in progress: random video and text chat, no account. Stack: Next.js 15, React 19, TypeScript, Supabase Realtime, Cloudflare. Try it"></picture></a>
 </p>
 
@@ -100,6 +101,8 @@ Today I'm preparing the **CDA title (Level 6) at SCHOLIA** and looking for my ne
   [Case study](https://www.mohamedsekkar.com/projets/eljamai-couture) · [Design](https://www.behance.net/mohamed_sekkar)
 - **🧑‍💼 Repère RH**: site for a training & recruitment firm: 10 service areas, quote and contact forms with **automated emails**. Live in production.<br>
   [**Live**](https://repererh.com) · [Case study](https://www.mohamedsekkar.com/projets/repere-rh)
+- **📨 Sky Services Maroc**: site for a bulk SMS agency in Casablanca: SMS offers for Morocco and abroad, **quote requests with automated emails**, WhatsApp and client area link. Live in production.<br>
+  [**Live**](https://skyservicesmaroc.com) · [Case study](https://www.mohamedsekkar.com/projets/sky-services-maroc)
 - **💬 Nexly** <sup>🚧 in progress</sup>: random video & text chat, an Omegle alternative: **real-time matching**, **on-device nudity blur** and moderation, no account needed.<br>
   [**Try it**](https://nexly.nexlychat.workers.dev) · [Case study](https://www.mohamedsekkar.com/projets/nexly)
 
