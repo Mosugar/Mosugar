@@ -37,13 +37,13 @@
 
 ### 👋 Hey, I'm Mohamed
 
-I design and ship **complete products**: the interface, the API, the database and the mobile app. I've been doing it for real clients since 2023.
+I design and ship **complete products**: the interface, the API, the database and the mobile app. I've been doing it for real clients since 2024.
 
 As co-founder and head of development at **Wardd Studios**, I built sites and apps for brands in fashion, music, events and e-commerce, from a couture shop selling to the UAE to a bilingual music studio with an AI assistant.
 
 Today I'm preparing the **CDA title (Level 6) at SCHOLIA** and looking for my next team.
 
-> 🤝 **Open to a 12-month alternance in France**<br>1 week at school · 3 weeks with you · Île-de-France
+> 🤝 **Open to a 12-month alternance in France**<br>1 day at school (Wednesday) · 4 days with you · Île-de-France
 >
 > 🇫🇷 *Je cherche une alternance de 12 mois. Parlons-en !*
 
@@ -53,7 +53,7 @@ Today I'm preparing the **CDA title (Level 6) at SCHOLIA** and looking for my ne
     <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/editor-mobile-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/editor-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/editor-light.svg">
-    <img src="assets/editor-light.svg" alt="const mohamed = { based: &quot;Paris, France&quot;, role: &quot;Full-Stack &amp; Mobile Dev&quot;, stack: [&quot;React&quot;, &quot;Laravel&quot;, &quot;React Native&quot;], alsoDo: [&quot;UI/UX&quot;, &quot;Spring Boot&quot;, &quot;Next.js&quot;], speaks: [&quot;Français&quot;, &quot;English&quot;, &quot;العربية&quot;], shipping: &quot;since 2023&quot;, lookingFor: &quot;12-month alternance&quot;, funFact: &quot;I design what I build&quot; }">
+    <img src="assets/editor-light.svg" alt="const mohamed = { based: &quot;Paris, France&quot;, role: &quot;Full-Stack &amp; Mobile Dev&quot;, stack: [&quot;React&quot;, &quot;Laravel&quot;, &quot;React Native&quot;], alsoDo: [&quot;UI/UX&quot;, &quot;Spring Boot&quot;, &quot;Next.js&quot;], speaks: [&quot;Français&quot;, &quot;English&quot;, &quot;العربية&quot;], shipping: &quot;since 2024&quot;, lookingFor: &quot;12-month alternance&quot;, funFact: &quot;I design what I build&quot; }">
   </picture>
 </p>
 

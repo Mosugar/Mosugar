@@ -226,7 +226,7 @@ CODE = [
     '  stack: ["React", "Laravel", "React Native"],',
     '  alsoDo: ["UI/UX", "Spring Boot", "Next.js"],',
     '  speaks: ["Français", "English", "العربية"],',
-    '  shipping: "since 2023",',
+    '  shipping: "since 2024",',
     '  lookingFor: "12-month alternance",',
     '  funFact: "I design what I build 🎨",',
     '};',
@@ -243,7 +243,7 @@ CODE_MOBILE = [
     '    "Next.js"],',
     '  speaks: ["Français", "English",',
     '    "العربية"],',
-    '  shipping: "since 2023",',
+    '  shipping: "since 2024",',
     '  lookingFor: "12-month alternance",',
     '  funFact: "I design what I build 🎨",',
     '};',
@@ -286,7 +286,7 @@ def editor(t, code=CODE, w=1000, size=30, display_width=820):
     )
     extra = ".caret{animation:blink 1.1s steps(1) infinite}@keyframes blink{50%{opacity:0}}"
     label = ("const mohamed = { based: Paris, France; role: Full-Stack & Mobile Dev; stack: React, Laravel, React Native; "
-             "alsoDo: UI/UX, Spring Boot, Next.js; speaks: Français, English, العربية; shipping: since 2023; "
+             "alsoDo: UI/UX, Spring Boot, Next.js; speaks: Français, English, العربية; shipping: since 2024; "
              "lookingFor: 12-month alternance; funFact: I design what I build }")
     return svg(w, h, body, label, extra, display_width=display_width)
 
